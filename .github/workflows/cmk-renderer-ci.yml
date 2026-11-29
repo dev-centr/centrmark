@@ -19,6 +19,10 @@ on:
       - ".github/workflows/cmk-renderer-ci.yml"
   workflow_dispatch:
 
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   renderer-conformance:
     runs-on: ubuntu-latest
