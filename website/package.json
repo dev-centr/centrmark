@@ -14,7 +14,7 @@
   "dependencies": {
     "@asciidoctor/core": "4.1.1",
     "@centrmark/cmk-renderer": "file:../packages/cmk-renderer",
-    "@dev-centr/themed-svg": "0.1.1",
+    "@devcentr/themed-svg": "0.1.1",
     "@kobalte/core": "^0.13.11",
     "@solidjs/meta": "^0.29.3",
     "@solidjs/router": "^0.13.3",
@@ -29,7 +29,7 @@
     "vinxi": "^0.5.7"
   },
   "devDependencies": {
-    "@dev-centr/mermaid-svg-css-vars": "0.1.2",
+    "@devcentr/mermaid-svg-css-vars": "0.1.2",
     "@mermaid-js/mermaid-cli": "11.17.0",
     "autoprefixer": "10.4.21",
     "postcss": "8.5.3",

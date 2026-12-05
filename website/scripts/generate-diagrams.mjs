@@ -5,7 +5,7 @@ import { createRequire } from "node:module";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { prepareThemedMermaidSvgDualOutput } from "@dev-centr/mermaid-svg-css-vars";
+import { prepareThemedMermaidSvgDualOutput } from "@devcentr/mermaid-svg-css-vars";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
 const mermaidCli = join(
