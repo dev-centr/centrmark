@@ -108,7 +108,7 @@ importers:
       '@centrmark/cmk-renderer':
         specifier: workspace:*
         version: link:../packages/cmk-renderer
-      '@dev-centr/themed-svg':
+      '@devcentr/themed-svg':
         specifier: 0.1.1
         version: 0.1.1
       '@kobalte/core':
@@ -148,7 +148,7 @@ importers:
         specifier: ^0.5.7
         version: 0.5.11(@parcel/watcher@2.6.0)(@types/node@22.20.1)(db0@0.3.4)(ioredis@5.11.1)(jiti@1.21.7)(terser@5.51.2)
     devDependencies:
-      '@dev-centr/mermaid-svg-css-vars':
+      '@devcentr/mermaid-svg-css-vars':
         specifier: 0.1.2
         version: 0.1.2
       '@mermaid-js/mermaid-cli':
@@ -324,13 +324,13 @@ packages:
   '@deno/shim-deno@0.19.2':
     resolution: {integrity: sha512-q3VTHl44ad8T2Tw2SpeAvghdGOjlnLPDNO2cpOxwMrBE/PVas6geWpbpIgrM+czOCH0yejp0yi8OaTuB+NU40Q==}
 
-  '@dev-centr/mermaid-svg-css-vars@0.1.2':
-    resolution: {integrity: sha512-XRpbCIGhcWTfAovb0I7JlV2EsJOEn/dJd3RVQSiVFVGbsweMmj1qOZ8ozmmQSNVo+y2eSJFDQEynjUUQgkofOg==}
+  '@devcentr/mermaid-svg-css-vars@0.1.2':
+    resolution: {integrity: sha512-46f/xS5VllUwXNjO2cFjLy+t81rAM5Oq0+2UVipIoC2ihPGvsZGe9FBgs6QDY16R16b1mflw0buCzKzbOFMYYg==}
     engines: {node: '>=20'}
     hasBin: true
 
-  '@dev-centr/themed-svg@0.1.1':
-    resolution: {integrity: sha512-hBZH3BKQErb3HRHOVUGL5mxPy6IHZ3EHMH0w4LoHtN+zmlj+wXC5ErVm5r0eTc8+IHN7OTjvaUMF+ZPhoNIMZA==}
+  '@devcentr/themed-svg@0.1.1':
+    resolution: {integrity: sha512-OfOJXw0adhc2/wDI540uIj44c+Jl+/qKf35bvERkQcdUc6G27aDQNYKEENqqfu0f33/HutJykxUn+DUTSs6QDg==}
     engines: {node: '>=20'}
     hasBin: true
 
@@ -3154,6 +3154,7 @@ packages:
   glob@13.0.6:
     resolution: {integrity: sha512-Wjlyrolmm8uDpm/ogGyXZXb1Z+Ca2B8NbJwqBVg0axK9GbBeoS7yGV6vjXnYdGm6X53iehEuxxbyiKp8QmN4Vw==}
     engines: {node: 18 || 20 || >=22}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   glob@8.1.0:
     resolution: {integrity: sha512-r8hpEjiQEYlF2QU0df3dS+nxxSIreXQS1qRhMJM0Q5NDdR386C7jb7Hwwod8Fgiuex+k0GFjgft18yvxm5XoCQ==}
@@ -5522,11 +5523,11 @@ snapshots:
       '@deno/shim-deno-test': 0.5.0
       which: 4.0.0
 
-  '@dev-centr/mermaid-svg-css-vars@0.1.2':
+  '@devcentr/mermaid-svg-css-vars@0.1.2':
     dependencies:
-      '@dev-centr/themed-svg': 0.1.1
+      '@devcentr/themed-svg': 0.1.1
 
-  '@dev-centr/themed-svg@0.1.1':
+  '@devcentr/themed-svg@0.1.1':
     dependencies:
       '@xmldom/xmldom': 0.8.15
       color-name: 2.1.1

@@ -13,7 +13,7 @@ The website ships two feature illustrations (`checklist` and `feature-tabs`) as 
 . *Editable sources* — Mermaid (`.mmd`) files under `website/diagrams/` describe the diagram structure.
 . *Theme manifests* — JSON manifests (`.theme.json`) map Mermaid paint targets to semantic tokens with light/dark presets.
 . *Generated outputs* — `website/scripts/generate-diagrams.mjs` renders canonical adaptive SVGs plus `.host.svg` siblings into `website/public/images/`.
-. *Runtime enhancement* — CMK content references the adaptive SVG with `@image[themed=true]`, and the client upgrades opted-in images through `@dev-centr/themed-svg`.
+. *Runtime enhancement* — CMK content references the adaptive SVG with `@image[themed=true]`, and the client upgrades opted-in images through `@devcentr/themed-svg`.
 
 == File layout
 
@@ -82,8 +82,8 @@ pnpm --dir website diagrams:check    # fail if committed assets are stale
 Dependencies involved:
 
 * `@mermaid-js/mermaid-cli@11.17.0` — renders `.mmd` to raw SVG
-* `@dev-centr/mermaid-svg-css-vars@0.1.2` — prepares dual themed outputs
-* `@dev-centr/themed-svg@0.1.1` — runtime host upgrade
+* `@devcentr/mermaid-svg-css-vars@0.1.2` — prepares dual themed outputs
+* `@devcentr/themed-svg@0.1.1` — runtime host upgrade
 
 Ensure `puppeteer` appears under `onlyBuiltDependencies` in the root `pnpm-workspace.yaml` so Mermaid CLI can launch headless Chromium in CI.
 
