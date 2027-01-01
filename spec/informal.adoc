@@ -113,6 +113,7 @@ Syntax: `@name[properties](content)`
 Examples:
 * `@badge[color="red"](New)` -> Renders a New red badge.
 * `@mention[user="rjamd"]` -> Renders a profile link to user 'rjamd'.
+* `Write to support@dev-centr.com` -> The address stays plain text; the `@` is not the start of an `@dev-centr` directive.
 
 === 3.3 Void Directives
 Used to render block-level elements that do not contain markdown content. They start with two colons `::` at the beginning of a line.

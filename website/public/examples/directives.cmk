@@ -17,7 +17,7 @@ Directives are the soul of CentrMark. They bridge the gap between simple text an
 
 Make your document pop without writing HTML spans or polluting your styles.
 Status: @badge[color="success"](Stable)
-For help, contact @mention[rjamd].
+For help, contact @mention[rjamd] or write support@dev-centr.com (the `@` in the address stays text).
 Watch out for the @icon[name="lucide-alert-triangle"] symbol.
 
 ## Admonitions

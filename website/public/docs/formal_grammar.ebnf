@@ -90,6 +90,8 @@ semantic_link = "[[" , url , [ space , "|" , space , inline_text ] , "]]" ;
 variable_ref = "${" , identifier , "}" ;
 
 (* 3.1 Inline Directives *)
+(* Lexer rule: `@` starts inline_directive only when it is not preceded by a letter, digit, or . _ - +.
+   Otherwise it is part of text_char (for example me@example.com). *)
 inline_directive = "@" , identifier , [ "[" , sdl_properties_{inline} , "]" ] , [ "(" , inline_text , ")" ] ;
 
 (* 4. Primitives *)
