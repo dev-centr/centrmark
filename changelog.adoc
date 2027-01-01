@@ -7,6 +7,11 @@
 * A short explainer for people new to `.cmk` lives at https://wiki.devcentr.org/wiki/Reference:CentrMark[Reference:CentrMark].
 * Detail: link:changelog-details/2026-12-31%20-%20living-wiki-reference.adoc[Living wiki reference].
 
+=== Email addresses stay text
+
+* An `@` that follows a letter, a digit, or `.`, `_`, `-`, or `+` is ordinary text. `me@example.com` stays an address. `@mention` after a space is still a directive.
+* Detail: link:changelog-details/2026-12-31%20-%20email-stays-text.adoc[Email addresses stay text].
+
 == 2026-11-15
 
 === README contents list

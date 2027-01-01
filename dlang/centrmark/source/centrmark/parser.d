@@ -197,6 +197,24 @@ private bool isIdentifierChar(char c)
 		|| c == '_';
 }
 
+// An @ after a letter, digit, or . _ - + belongs to an address such as me@example.com.
+private bool atFollowsAddress(string s, size_t i)
+{
+	if (i == 0)
+		return false;
+	auto prev = s[i - 1];
+	return isIdentifierChar(prev) || prev == '.' || prev == '+';
+}
+
+private bool atStartsDirective(string s, size_t i)
+{
+	return i < s.length
+		&& s[i] == '@'
+		&& i + 1 < s.length
+		&& isIdentifierChar(s[i + 1])
+		&& !atFollowsAddress(s, i);
+}
+
 private bool parseIdentifier(string s, size_t start, out string ident, out size_t end)
 {
 	ident = "";
@@ -350,7 +368,8 @@ AstInlineNode[] parseInlines(string input)
 	while (i < s.length)
 	{
 		// Inline directive: @name [props] (content?)
-		if (s[i] == '@')
+		// An address keeps its @: me@example.com is text, not a directive named example.
+		if (atStartsDirective(s, i))
 		{
 			size_t start = i;
 			size_t j = i + 1;
@@ -572,7 +591,7 @@ AstInlineNode[] parseInlines(string input)
 		while (i < s.length)
 		{
 			auto ch = s[i];
-			if (ch == '@' || ch == '$' || ch == '`' || ch == '[' || ch == '*' || ch == '_' )
+			if (atStartsDirective(s, i) || ch == '$' || ch == '`' || ch == '[' || ch == '*' || ch == '_' )
 				break;
 			i++;
 		}
@@ -1189,5 +1208,17 @@ unittest
 
 	auto shown = parseCmk("```kdl\nnode\n```\n");
 	assert(shown.blocks[0].kind == BlockKind.CodeBlock);
+
+	auto mail = parseCmk("Write to me@example.com\n");
+	assert(mail.blocks.length == 1);
+	assert(mail.blocks[0].kind == BlockKind.Paragraph);
+	assert(mail.blocks[0].paragraph.inlines.length == 1);
+	assert(mail.blocks[0].paragraph.inlines[0].kind == InlineKind.Text);
+	assert(mail.blocks[0].paragraph.inlines[0].text == "Write to me@example.com");
+
+	auto mention = parseCmk("Hi @mention[user=\"rjamd\"]\n");
+	assert(mention.blocks[0].paragraph.inlines.length == 2);
+	assert(mention.blocks[0].paragraph.inlines[1].kind == InlineKind.InlineDirective);
+	assert(mention.blocks[0].paragraph.inlines[1].directiveName == "mention");
 }
 

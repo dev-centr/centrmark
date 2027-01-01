@@ -1,0 +1,9 @@
+= 2026-12-31
+
+== Email addresses stay text
+
+The reference parser treated every `@` followed by a name as an inline directive. `Write to me@example.com` became the text `Write to me`, a directive named `example`, and the text `.com`.
+
+An `@` that follows a letter, a digit, or `.`, `_`, `-`, or `+` is now ordinary text. A directive still starts after a space or at the beginning of the line, so `Hi @mention[user="rjamd"]` is unchanged.
+
+The informal specification says the same rule.
