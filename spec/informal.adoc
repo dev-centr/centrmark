@@ -107,7 +107,7 @@ Where Markdown fails is its lack of standard structural markup (admonitions, tab
 Directives optionally take strongly typed properties declared via an inline fragment of **SDL** wrapped in square brackets `[ ... ]`.
 
 === 3.2 Inline Directives
-Used within spans of text. An inline directive begins with an `@` character followed by its name. Like macros in Confluence, they enable rich integrations.
+Used within spans of text. An inline directive begins with an `@` character followed by its name. An `@` that follows a letter, a digit, or `.`, `_`, `-`, or `+` is ordinary text, so an address such as `me@example.com` stays intact. Like macros in Confluence, they enable rich integrations.
 Syntax: `@name[properties](content)`
 
 Examples:
