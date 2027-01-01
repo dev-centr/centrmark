@@ -6,4 +6,4 @@ The reference parser treated every `@` followed by a name as an inline directive
 
 An `@` that follows a letter, a digit, or `.`, `_`, `-`, or `+` is now ordinary text. A directive still starts after a space or at the beginning of the line, so `Hi @mention[user="rjamd"]` is unchanged.
 
-The informal specification says the same rule.
+The informal specification, formal grammar comment, and `examples/directives.cmk` show the same rule. CTS vector: `conformance/vectors/inline-email-address.cmk`.

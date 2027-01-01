@@ -13,6 +13,7 @@ ifdef::env-github[]
 <a href="https://github.com/dev-centr/centrmark/stargazers"><img src="https://img.shields.io/github/stars/dev-centr/centrmark.svg?style=for-the-badge" alt="Stars"></a>
 <a href="https://github.com/dev-centr/centrmark/issues"><img src="https://img.shields.io/github/issues/dev-centr/centrmark.svg?style=for-the-badge" alt="Issues"></a>
 <a href="https://github.com/dev-centr/centrmark/blob/main/LICENSE"><img src="https://img.shields.io/github/license/dev-centr/centrmark.svg?style=for-the-badge" alt="License"></a>
+<a href="https://dev-centr.github.io/centrmark/"><img src="https://img.shields.io/badge/Docs-Dev--Centr-2ea44f?style=for-the-badge" alt="Docs | Dev-Centr"></a>
 <br />
 <h3 align="center">CentrMark (CMK)</h3>
 <p align="center">
@@ -31,6 +32,7 @@ image:https://img.shields.io/github/forks/dev-centr/centrmark.svg?style=for-the-
 image:https://img.shields.io/github/stars/dev-centr/centrmark.svg?style=for-the-badge[Stars,link=https://github.com/dev-centr/centrmark/stargazers]
 image:https://img.shields.io/github/issues/dev-centr/centrmark.svg?style=for-the-badge[Issues,link=https://github.com/dev-centr/centrmark/issues]
 image:https://img.shields.io/github/license/dev-centr/centrmark.svg?style=for-the-badge[License,link=https://github.com/dev-centr/centrmark/blob/main/LICENSE]
+image:https://img.shields.io/badge/Docs-Dev--Centr-2ea44f?style=for-the-badge[Docs | Dev-Centr,link=https://dev-centr.github.io/centrmark/]
 
 = CentrMark (CMK)
 
@@ -85,7 +87,7 @@ CentrMark defines three core mechanisms that extend Markdown capabilities seamle
 
 * *The Void Directive*: `:: toc` – self-closing, single-line functions or elements without content.
 * *The Block Directive*: `::: tabs` – container elements that hold complex markdown or other directives.
-* *The Inline Directive*: `@badge[color="red"](New)` – text-span level enrichments.
+* *The Inline Directive*: `@badge[color="red"](New)` – text-span level enrichments. An `@` inside an email address (`support@dev-centr.com`) stays plain text.
 
 For detailed breakdown, please see the `spec/` folder.
 

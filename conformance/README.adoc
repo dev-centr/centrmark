@@ -4,7 +4,7 @@ The Conformance Test Suite (CTS) is the practical mechanism behind CentrMark’s
 
 == Directory intent
 
-* `vectors/` contains input `.cmk` documents grouped by feature area.
+* `vectors/` contains input `.cmk` documents grouped by feature area (for example `inline-email-address.cmk` for `@` in email addresses).
 * For each vector, the CTS records expected outputs (for example: canonicalized AST JSON and/or normalized diagnostic classifications).
 
 The precise output formats are intended to be stable and versioned so that implementers can build deterministic tooling.

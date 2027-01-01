@@ -10,6 +10,7 @@
 === Email addresses stay text
 
 * An `@` that follows a letter, a digit, or `.`, `_`, `-`, or `+` is ordinary text. `me@example.com` stays an address. `@mention` after a space is still a directive.
+* CTS vector: `conformance/vectors/inline-email-address.cmk`.
 * Detail: link:changelog-details/2026-12-31%20-%20email-stays-text.adoc[Email addresses stay text].
 
 == 2026-11-15

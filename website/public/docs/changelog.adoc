@@ -2,6 +2,19 @@
 
 This changelog acts as a centralized historical record of the evolution of the CentrMark standard over time.
 
+== 2026-12-31
+
+=== Living wiki reference
+
+* A short explainer for people new to `.cmk` lives at https://wiki.devcentr.org/wiki/Reference:CentrMark[Reference:CentrMark].
+* Detail: link:changelog-details/2026-12-31%20-%20living-wiki-reference.adoc[Living wiki reference].
+
+=== Email addresses stay text
+
+* An `@` that follows a letter, a digit, or `.`, `_`, `-`, or `+` is ordinary text. `me@example.com` stays an address. `@mention` after a space is still a directive.
+* CTS vector: `conformance/vectors/inline-email-address.cmk`.
+* Detail: link:changelog-details/2026-12-31%20-%20email-stays-text.adoc[Email addresses stay text].
+
 == 2026-09-08 – Adaptive website diagrams
 
 * Replaced two fixed website illustrations with editable Mermaid diagrams and standalone-adaptive SVGs.

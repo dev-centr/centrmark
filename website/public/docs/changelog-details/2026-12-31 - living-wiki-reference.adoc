@@ -1,0 +1,7 @@
+= 2026-12-31
+
+== Living wiki reference
+
+CentrMark has a short living page on DevCentr Wiki: https://wiki.devcentr.org/wiki/Reference:CentrMark[Reference:CentrMark].
+
+The project docs and the informal specification stay in this repository. The wiki page is the explainer for people who have not seen `.cmk` before.
