@@ -57,7 +57,7 @@ image:https://github.com/dev-centr/centrmark/actions/workflows/cmk-release.yml/b
 
 == About The Project
 
-CentrMark (`.cmk`) is the ideal markup format designed for modern technical writing and developer documentation. It explicitly seeks to address the limitations of Markdown, the syntactic noise of AsciiDoc, and the heavy developer-centric Javascript infiltration introduced by MDX, by providing a completely declarative, clean, and extensible syntax for document blocks and spans.
+CentrMark (`.cmk`) is the ideal markup format designed for modern technical writing and developer documentation. It explicitly seeks to address the limitations of Markdown, the syntactic noise of AsciiDoc, and the heavy developer-centric Javascript infiltration introduced by MDX, by providing a completely declarative, clean, and extensible syntax for document blocks and spans. A short living explainer, with links to the spec and the project docs, is on the wiki: https://wiki.devcentr.org/wiki/Reference:CentrMark[Reference:CentrMark].
 
 === Core Philosophy
 
